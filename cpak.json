@@ -4,7 +4,7 @@
   "name": "Sunshine",
   "description": "Stream games and desktops to Moonlight clients.",
   "version": "2026.516.143833",
-  "image": "ghcr.io/containerpak/sunshine@sha256:7ddcda56ad21c36e34db45f873985f00c6c010845598c9c93fa74790dafa2131",
+  "image": "ghcr.io/containerpak/sunshine@sha256:5b2222b9443c394d14db8614b016b072c3076abefe1e2fd3c21ca91f6f2ceaab",
   "binaries": [
     "/usr/bin/sunshine"
   ],
